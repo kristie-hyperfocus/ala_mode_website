@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services &amp; Pricing | A La Mode Hair &amp; Beauty</title>
+  <meta name="description" content="Services and pricing at A La Mode Hair &amp; Beauty, Moorooka. Cuts, colour, styling, treatments, and special occasion hair. Call (07) 3848 3766.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        A La Mode
+        <span>Hair &amp; Beauty</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="tel:0738483766" class="nav__cta">Call Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero has-leaves">
+    <!-- Monstera leaf, top-right -->
+    <div class="leaf leaf--top-right" data-speed="0.4" style="width:240px; top:-20px; right:-40px; opacity:0.55;">
+      <img src="assets/leaves/leaf-monstera.png" alt="" aria-hidden="true">
+    </div>
+    <div class="container">
+      <span class="section-label reveal">What We Offer</span>
+      <h1 class="reveal">Services &amp; Pricing</h1>
+      <p class="reveal">From a quick trim to a full colour transformation - we do it all, at prices that won't cost you an arm and a leg.</p>
+    </div>
+  </section>
+
+  <!-- SERVICES GRID -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">Our Services</span>
+        <h2>Everything Your Hair Needs</h2>
+        <hr class="divider">
+        <p class="lead" style="max-width: 520px; margin: 0 auto;">Every service starts with a proper consultation. We listen to what you want, offer honest suggestions, and deliver results you'll love.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Cuts -->
+        <div class="service-card">
+          <span class="service-card__icon">&#9986;&#65039;</span>
+          <h3>Cuts &amp; Styling</h3>
+          <p>Precision cuts tailored to your face shape, hair texture, and lifestyle. Blow-dry and style included.</p>
+          <ul class="service-card__items">
+            <li><span>Women's cut &amp; blow-dry</span><span class="price">From $75</span></li>
+            <li><span>Men's cut</span><span class="price">From $45</span></li>
+            <li><span>Children's cut (under 12)</span><span class="price">From $35</span></li>
+            <li><span>Blow-dry &amp; style only</span><span class="price">From $55</span></li>
+            <li><span>Fringe trim</span><span class="price">From $15</span></li>
+          </ul>
+        </div>
+
+        <!-- Colour -->
+        <div class="service-card">
+          <span class="service-card__icon">&#127912;</span>
+          <h3>Colour</h3>
+          <p>From subtle root touch-ups to full balayage transformations. Our colourists listen first, then deliver.</p>
+          <ul class="service-card__items">
+            <li><span>Full colour</span><span class="price">From $120</span></li>
+            <li><span>Root touch-up</span><span class="price">From $85</span></li>
+            <li><span>Balayage / Ombre</span><span class="price">From $160</span></li>
+            <li><span>Highlights (partial)</span><span class="price">From $110</span></li>
+            <li><span>Highlights (full)</span><span class="price">From $160</span></li>
+            <li><span>Toning</span><span class="price">From $55</span></li>
+          </ul>
+        </div>
+
+        <!-- Treatments -->
+        <div class="service-card">
+          <span class="service-card__icon">&#128134;</span>
+          <h3>Treatments</h3>
+          <p>Give your hair the care it deserves. Nourishing treatments for all hair types - including curly and colour-treated hair.</p>
+          <ul class="service-card__items">
+            <li><span>Deep conditioning</span><span class="price">From $35</span></li>
+            <li><span>Olaplex treatment</span><span class="price">From $55</span></li>
+            <li><span>Scalp treatment</span><span class="price">From $40</span></li>
+            <li><span>Glossing treatment</span><span class="price">From $45</span></li>
+          </ul>
+        </div>
+
+        <!-- Special Occasions -->
+        <div class="service-card">
+          <span class="service-card__icon">&#128141;</span>
+          <h3>Special Occasions</h3>
+          <p>Wedding hair, formal styling, and event-ready looks. We'll make you feel beautiful on the day that matters most.</p>
+          <ul class="service-card__items">
+            <li><span>Bridal hair (on-location)</span><span class="price">POA</span></li>
+            <li><span>Wedding party styling</span><span class="price">POA</span></li>
+            <li><span>Formal / event updo</span><span class="price">From $95</span></li>
+            <li><span>Trial styling session</span><span class="price">From $75</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Pricing note -->
+      <div style="background: var(--blush-light); border-left: 3px solid var(--blush); border-radius: 4px; padding: 20px 24px; margin-top: 40px; max-width: 720px; margin-left: auto; margin-right: auto;">
+        <p style="margin: 0; font-size: 0.9rem; color: var(--text);">
+          <strong>A note on pricing:</strong> Prices listed are starting guides and vary depending on hair length, thickness, and the complexity of the service. Your stylist will give you an accurate quote during your consultation before any work begins. No surprises.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY STRIP -->
+  <section class="section section--blush-mid" style="padding-top: 0; padding-bottom: 0;">
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="images/ala-mode-moorooka-blonde-balayage-beachy-waves-long.jpg" alt="Blonde balayage beachy waves long hair A La Mode Moorooka" loading="lazy">
+      </div>
+      <div class="gallery-item">
+        <img src="images/ala-mode-moorooka-chocolate-caramel-balayage-curls.jpg" alt="Chocolate caramel balayage curls at A La Mode Hair Moorooka" loading="lazy">
+      </div>
+      <div class="gallery-item">
+        <img src="images/ala-mode-moorooka-ash-silver-blonde-long-waves-salon-interior.jpg" alt="Ash silver blonde long waves at A La Mode salon Moorooka interior" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section has-leaves">
+    <!-- Palm frond accent -->
+    <div class="leaf leaf--top-left" data-speed="0.35" style="width:200px; top:-30px; left:-30px; opacity:0.5; transform:rotate(10deg);">
+      <img src="assets/leaves/leaf-palm-frond.png" alt="" aria-hidden="true">
+    </div>
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">Why A La Mode</span>
+        <h2>What Makes Us Different</h2>
+        <hr class="divider">
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; margin-top: 48px;">
+
+        <div style="text-align: center; padding: 32px 20px; background: var(--white); border: 1px solid var(--blush-mid); border-radius: var(--radius);">
+          <div style="font-size: 2.2rem; margin-bottom: 14px;">&#128066;</div>
+          <h3 style="font-size: 1.05rem; margin-bottom: 8px; color: var(--dark);">We Actually Listen</h3>
+          <p style="font-size: 0.88rem; color: var(--text-light);">Tell us what you want. We'll deliver it - not what we think you meant.</p>
+        </div>
+
+        <div style="text-align: center; padding: 32px 20px; background: var(--white); border: 1px solid var(--blush-mid); border-radius: var(--radius);">
+          <div style="font-size: 2.2rem; margin-bottom: 14px;">&#127775;</div>
+          <h3 style="font-size: 1.05rem; margin-bottom: 8px; color: var(--dark);">Expert Colourists</h3>
+          <p style="font-size: 0.88rem; color: var(--text-light);">Amazing colour at amazing pricing. Our colourists are consistently called out by name in client reviews.</p>
+        </div>
+
+        <div style="text-align: center; padding: 32px 20px; background: var(--white); border: 1px solid var(--blush-mid); border-radius: var(--radius);">
+          <div style="font-size: 2.2rem; margin-bottom: 14px;">&#128256;</div>
+          <h3 style="font-size: 1.05rem; margin-bottom: 8px; color: var(--dark);">Curly Hair Specialists</h3>
+          <p style="font-size: 0.88rem; color: var(--text-light);">"I've finally found someone who understands curly hair." We hear this a lot, and we're proud of it.</p>
+        </div>
+
+        <div style="text-align: center; padding: 32px 20px; background: var(--white); border: 1px solid var(--blush-mid); border-radius: var(--radius);">
+          <div style="font-size: 2.2rem; margin-bottom: 14px;">&#128197;</div>
+          <h3 style="font-size: 1.05rem; margin-bottom: 8px; color: var(--dark);">Short Notice Welcome</h3>
+          <p style="font-size: 0.88rem; color: var(--text-light);">We can usually fit you in on short notice. Give us a call and we'll do our best.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip">
+    <div class="container">
+      <h2>Give Us a Call</h2>
+      <p>We'd love to hear what you're after. Short notice is usually fine.</p>
+      <a href="tel:0738483766" class="btn btn--white">Call Now: (07) 3848 3766</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <div class="footer__brand">A La Mode</div>
+          <p class="footer__tagline">Hair &amp; Beauty · Moorooka, Brisbane</p>
+          <p style="margin-top: 16px; font-size: 0.84rem; color: rgba(255,255,255,0.5);">Walk out feeling a million bucks, every time.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact &amp; Booking</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit Us</h4>
+          <ul class="footer__links" style="line-height: 1.9;">
+            <li>1/149 Beaudesert Rd</li>
+            <li>Moorooka QLD 4105</li>
+            <li style="margin-top: 8px;"><a href="tel:0738483766">(07) 3848 3766</a></li>
+            <li style="margin-top: 8px; font-size: 0.78rem; color: rgba(255,255,255,0.35);">Tue-Fri: 9am-5pm (Thu til 7pm)<br>Sat: 8am-2pm · Mon &amp; Sun: Closed</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 A La Mode Hair &amp; Beauty. All rights reserved.</span>
+        <span>Moorooka, Brisbane QLD</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function() {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.utils.toArray('.reveal').forEach(function(el) {
+      gsap.from(el, {
+        opacity: 0, y: 36, duration: 1.1, ease: 'power3.out',
+        scrollTrigger: { trigger: el, start: 'top 88%', once: true }
+      });
+    });
+
+    // Stagger service cards
+    var cards = document.querySelectorAll('.service-card');
+    if (cards.length) {
+      gsap.from(cards, {
+        opacity: 0, y: 28, stagger: 0.12, duration: 0.9, ease: 'power2.out',
+        scrollTrigger: { trigger: '.services-grid', start: 'top 82%', once: true }
+      });
+    }
+
+    // Floating leaves
+    document.querySelectorAll('.leaf[data-speed]').forEach(function(leaf) {
+      var speed = parseFloat(leaf.dataset.speed) || 0.4;
+      gsap.to(leaf, {
+        yPercent: -40 * speed, ease: 'none',
+        scrollTrigger: {
+          trigger: leaf.closest('section') || leaf.parentElement,
+          start: 'top bottom', end: 'bottom top', scrub: 2.5
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
